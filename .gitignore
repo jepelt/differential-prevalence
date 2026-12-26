@@ -1,0 +1,14 @@
+# RStudio and R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Stan and cmdstan build artifacts
+*.exe
+*.o
+
+# OS
+Thumbs.db
+.DS_Store
